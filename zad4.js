@@ -14,12 +14,12 @@ const brojac = (function () {
     };
 })();
 
-// Primjer korištenja
-console.log(brojac.dodaj());   // 1
-console.log(brojac.dodaj());   // 2
-console.log(brojac.dodaj());   // 3
+const prikaz = document.getElementById("prikaz");
 
-console.log(brojac.resetuj()); // 0
+document.getElementById("dodaj").addEventListener("click", function () {
+    prikaz.textContent = brojac.dodaj();
+});
 
-console.log(brojac.dodaj());   // 1
-console.log(brojac.dodaj());   // 2
+document.getElementById("resetuj").addEventListener("click", function () {
+    prikaz.textContent = brojac.resetuj();
+});
