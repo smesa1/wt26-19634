@@ -1,0 +1,15 @@
+{
+  "name": "wt-lv7-express",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Laboratorijska vjezba 7 - Express (1. dio)",
+  "scripts": {
+    "express1": "node zadatak1/server.js",
+    "express2": "node zadatak2/server.js",
+    "express2:pogresno": "node zadatak2/server.js --pogresno",
+    "express3": "node zadatak3/server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^5.1.0" }
+}

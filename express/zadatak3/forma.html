@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Procjena aktivnosti</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 480px; margin: 40px auto; padding: 0 16px; }
+        form { display: grid; gap: 10px; }
+        input, button { font: inherit; padding: 10px; border: 1px solid #aaa; border-radius: 4px; }
+        button { background: #333; color: white; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Procjena aktivnosti</h1>
+    <p>Prag trajanja je 30 minuta.</p>
+    <form action="/procjena" method="POST" enctype="application/x-www-form-urlencoded">
+        <label for="naziv">Naziv aktivnosti</label>
+        <input id="naziv" name="naziv" type="text" required>
+        <label for="trajanje">Trajanje (minute)</label>
+        <input id="trajanje" name="trajanje" type="number" step="any" min="0" required>
+        <button type="submit">Procijeni</button>
+    </form>
+</body>
+</html>

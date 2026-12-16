@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Unos u imenik</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 480px; margin: 40px auto; padding: 0 16px; color: #222; }
+        form { display: grid; gap: 10px; }
+        input, button { font: inherit; padding: 10px; border: 1px solid #aaa; border-radius: 4px; }
+        button { background: #333; color: white; cursor: pointer; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Unos u telefonski imenik</h1>
+    <form action="/" method="POST">
+        <label for="ime">Ime</label>
+        <input id="ime" name="ime" type="text" required>
+        <label for="prezime">Prezime</label>
+        <input id="prezime" name="prezime" type="text" required>
+        <label for="adresa">Adresa</label>
+        <input id="adresa" name="adresa" type="text" required>
+        <label for="broj_telefona">Broj telefona</label>
+        <input id="broj_telefona" name="broj_telefona" type="tel" required>
+        <button type="submit">Dodaj u imenik</button>
+    </form>
+</body>
+</html>
