@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJAX pretraga kataloga</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 750px; margin: 40px auto; padding: 0 15px; }
+        form { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+        label { display: flex; flex-direction: column; gap: 6px; }
+        input, select, button { padding: 9px; font: inherit; }
+        li { padding: 7px; }
+    </style>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Pretraga kataloga</h1>
+    <form id="pretraga">
+        <label>Dio naziva
+            <input id="naziv" name="naziv" type="text" placeholder="Npr. laptop">
+        </label>
+        <label>Kategorija
+            <select id="kategorija" name="kategorija">
+                <option value="Sve">Sve</option>
+                <option value="Racunari">Računari</option>
+                <option value="Monitori">Monitori</option>
+                <option value="Oprema">Oprema</option>
+            </select>
+        </label>
+        <button id="dugme" type="submit">Pretraži</button>
+    </form>
+    <p id="status" role="status">Unesi kriterije i pokreni pretragu.</p>
+    <ul id="rezultati"></ul>
+</body>
+</html>
