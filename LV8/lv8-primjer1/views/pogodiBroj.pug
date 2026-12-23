@@ -1,0 +1,17 @@
+doctype html
+html(lang="bs")
+  head
+    meta(charset="utf-8")
+    title Pogodi broj — obična forma
+  body
+    main
+      h1 Pogodi broj — obična forma
+      p Preostalo pokušaja: #[strong#preostalo= preostalo]
+      p#poruka= poruka
+      if zavrsena
+        a(href="/") Nova igra
+      else
+        form(action="/" method="post")
+          label(for="pokusaj") Broj od 1 do 100
+          input#pokusaj(type="number" name="pokusaj" min="1" max="100" step="1" required)
+          button(type="submit") Pogodi

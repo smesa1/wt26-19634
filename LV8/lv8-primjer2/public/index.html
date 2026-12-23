@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <title>Pogodi broj — AJAX</title>
+  <script src="igra.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Pogodi broj — AJAX</h1>
+    <p>Preostalo pokušaja: <strong id="preostalo">–</strong></p>
+    <p id="poruka" role="status"></p>
+    <form id="igra">
+      <label for="pokusaj">Broj od 1 do 100</label>
+      <input type="number" id="pokusaj" min="1" max="100" step="1" required disabled>
+      <button id="pogodi" type="submit" disabled>Pogodi</button>
+      <button id="nova" type="button">Nova igra</button>
+    </form>
+  </main>
+</body>
+</html>

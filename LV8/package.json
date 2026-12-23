@@ -1,0 +1,15 @@
+{
+  "name": "wt-lv8",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lv8:p1": "node lv8-primjer1/server.js",
+    "lv8:p2": "node lv8-primjer2/server.js",
+    "lv8:z3": "node lv8-nacrt/server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.0",
+    "express-session": "^1.18.2",
+    "pug": "^3.0.3"
+  }
+}

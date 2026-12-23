@@ -1,0 +1,26 @@
+doctype html
+html(lang="bs")
+  head
+    meta(charset="utf-8")
+    title Nacrt prijedloga aktivnosti
+    script(src="/nacrt.js" defer)
+  body
+    main
+      h1 Nacrt prijedloga aktivnosti
+      form#forma
+        fieldset#polja(disabled)
+          p
+            label(for="naslov") Naslov
+            input#naslov(name="naslov" type="text")
+          p
+            label(for="opis") Kratki opis
+            textarea#opis(name="opis" rows="4")
+          p
+            label(for="kategorija") Kategorija aktivnosti
+            select#kategorija(name="kategorija" required)
+              option(value="") Odaberi kategoriju
+              each kategorija in kategorije
+                option(value=kategorija)= kategorija
+          button(type="submit") Sačuvaj
+          button#obrisi(type="button") Obriši nacrt
+      p#poruka(role="status")
