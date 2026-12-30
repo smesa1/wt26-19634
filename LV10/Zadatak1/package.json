@@ -1,0 +1,1 @@
+{"name":"lv10-zadatak1","version":"1.0.0","private":true,"scripts":{"start":"node zadatak1.js"},"dependencies":{"sequelize":"^6.37.5","mysql2":"^3.11.0"}}
