@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LV9 · Zadatak 3</title>
+    <script src="zadatak3.js" defer></script>
+    <style>
+        body { font: 17px/1.5 system-ui; max-width: 700px; margin: 5vh auto; padding: 0 20px; color: #183345; background: #f4f8fa; }
+        small { color: #076b65; font-weight: bold; }
+        h1 { font-size: 1.65rem; margin-top: 6px; }
+        label { display: block; font-weight: 600; margin: 18px 0 5px; }
+        input, textarea { box-sizing: border-box; width: 100%; font-size: 16px; padding: 12px; border: 1px solid #94acb8; border-radius: 6px; }
+        button { padding: 10px 20px; background: #096b63; color: white; font: inherit; border: none; border-radius: 6px; cursor: pointer; margin-top: 12px; }
+        button:hover { background: #045149; }
+    </style>
+</head>
+<body>
+    <small>WEB TEHNOLOGIJE · LV9 / ZADATAK 3</small>
+    <h1>Provjera i izdvajanje vremena</h1>
+    <label for="vrijeme">Početak aktivnosti (HH:MM)</label>
+    <input id="vrijeme" type="text" value="08:30">
+    <label for="tekst">Rečenica s vremenima odvojenim razmacima</label>
+    <textarea id="tekst" rows="3">Početak u 08:30 pauza u 12:15 greška 25:00 kraj u 16:45</textarea>
+    <button id="provjeri">Provjeri i izdvoji</button>
+    <div aria-live="polite">
+        <p id="poruka"></p>
+        <p id="rezultat"></p>
+    </div>
+</body>
+</html>
